@@ -1,1 +1,2 @@
-Try adding a custom sideba
+Try adding a custom sidebar.
+Bu what should I put in it? ...
